@@ -601,3 +601,10 @@ The latest merged change should be present on `main`.
 
 Final verification confirms that the feature development cycle has been
 completed successfully and that the repository is ready for the next feature.
+
+## Branch Protection
+
+The `main` branch is protected by GitHub repository rulesets.
+
+All changes must be submitted through pull requests, and the
+`Build and Test` GitHub Actions check must pass before merging.
